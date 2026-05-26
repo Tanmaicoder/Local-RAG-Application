@@ -14,7 +14,7 @@ from datetime import datetime
 # -------- CONFIG --------
 CONFIG_FILE = "user_config.json"
 DEFAULT_CONFIG = {
-    "model_name": "llama3",
+    "model_name": "phi",
     "temperature": 0.7,
     "top_p": 1.0,
     "max_tokens": 512,
